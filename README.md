@@ -10,7 +10,7 @@ Idealizado e desenvolvido por **Gustavo Henrique Novaes Gomes** ([`@GustaHerin`]
 
 ### Acesse o repositório oficial do projeto
 
-O código-fonte completo, o guia de configuração e os instaladores oficiais (`.rpm` e `.AppImage`) estão publicados na organização **TundraLab**:
+O código-fonte completo, o guia de configuração e os instaladores oficiais, estão publicados na organização **TundraLab**:
 
 - **Repositório principal:** [github.com/TundraLab/Custodia](https://github.com/TundraLab/Custodia)
 - **Download da versão mais recente:** [github.com/TundraLab/Custodia/releases/latest](https://github.com/TundraLab/Custodia/releases/latest)
